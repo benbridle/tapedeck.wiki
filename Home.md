@@ -31,7 +31,7 @@ What classes we need.
 
 ## Style Guide
 
-variable_names
-functionNames
-ClassNames
-CONSTANT_NAMES
+- variable_names
+- functionNames
+- ClassNames
+- CONSTANT_NAMES
