@@ -28,3 +28,10 @@ What classes we need.
 - Everything in it's place, manage our classes well
 - Keep the repo clean. Atomic commits, and branches for every feature. 
 - Only use low-level libraries, for things that will be too hard or tedious to roll our own of. For learning purposes, and to not get affected by too many dependencies, and to stay completely cross-platform.
+
+## Style Guide
+
+variable_names
+functionNames
+ClassNames
+CONSTANT_NAMES
