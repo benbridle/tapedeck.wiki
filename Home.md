@@ -27,4 +27,4 @@ What classes we need.
 - Keep code tidy and manageable, minimal
 - Everything in it's place, manage our classes well
 - Keep the repo clean. Atomic commits, and branches for every feature. 
-- Only use household name libraries (OpenAL for example). For learning purposes, and to not get affected by too many dependencies, and to stay completely cross-platform.
+- Only use low-level libraries, for things that will be too hard or tedious to roll our own of. For learning purposes, and to not get affected by too many dependencies, and to stay completely cross-platform.
