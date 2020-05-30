@@ -26,6 +26,12 @@ A dynamically resizing surface for drawing visual content to. Users will typical
 
 Specifies a rectangle, used for representing the location and size of a Window. Has x and y of top-left corner, and a width and height.
 
+If numbers are positive (standard rect behaviour):
+- (x of left-edge, y of top edge, width, height)
+
+If numbers are negative:
+- (-x of left edge, -y of top edge, -x of right edge, -y of bottom edge)
+
 ### Screenspace Rect
 
 A subclass that allows specifying the rect with regards to the parent Viewport. Allows for anchoring edges of the Rect to different sides of the Viewport when resizing. 
