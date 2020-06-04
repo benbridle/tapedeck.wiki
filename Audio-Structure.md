@@ -16,4 +16,4 @@
 
 ## Clip
 	- Contains raw audio data
-	- Contains time data (start location, length, end location)
+	- Contains time data pertaining to itself (start location, length, end location)
